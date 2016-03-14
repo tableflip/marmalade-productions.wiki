@@ -1,7 +1,28 @@
 
 # marmalade-productions
 
+#### Colours
+
+Yellow
+RGB: 245.226.116
+HEX: F5E274
+
+Dark Grey
+RGB: 46.52.63
+HEX: 2E343F
+
+Celadon
+RGB: 218.224.204
+HEX: DAE0CC
+
+Ochre (for greyed out icons)
+RGB: 198.184.119
+HEX: C6B877
+
+--- 
+
 It is a assumed that we will have a simple, versioned, key/value store. Structure is defined in the html / templates.
+
 
 ![][1]
 
