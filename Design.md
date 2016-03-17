@@ -23,10 +23,7 @@ HEX: C6B877
 
 It is a assumed that we will have a simple, versioned, key/value store. Structure is defined in the html / templates.
 
-
-
-
-![][1]
+![LATEST](https://cloud.githubusercontent.com/assets/4499581/13843594/7f163b84-ec2c-11e5-9d62-8d6d9a892da8.jpg)
 
 ```js
 {
@@ -38,10 +35,6 @@ It is a assumed that we will have a simple, versioned, key/value store. Structur
 }
 ```
 
----
-
-![][2]
-
 ```js
 {
   "about-h1": "About Marmalade",
@@ -52,9 +45,7 @@ It is a assumed that we will have a simple, versioned, key/value store. Structur
 }
 ```
 
----
 
-![][3]
 
 ```js
 {
@@ -63,9 +54,7 @@ It is a assumed that we will have a simple, versioned, key/value store. Structur
 }
 ```
 
----
 
-![][4]
 
 ```js
 {
@@ -73,8 +62,6 @@ It is a assumed that we will have a simple, versioned, key/value store. Structur
   "clients-link": "Full client list"
 }
 ```
-
-![][5]
 
 ```js
 {
@@ -88,8 +75,6 @@ It is a assumed that we will have a simple, versioned, key/value store. Structur
   ]
 }
 ```
-
-![][6]
 
 ```js
 {
