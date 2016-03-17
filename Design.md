@@ -24,6 +24,8 @@ HEX: C6B877
 It is a assumed that we will have a simple, versioned, key/value store. Structure is defined in the html / templates.
 
 
+
+
 ![][1]
 
 ```js
@@ -103,8 +105,6 @@ It is a assumed that we will have a simple, versioned, key/value store. Structur
 
 ---
 
-
-![][7]
 ```js
 {
   "contact-h1": "Contact",
@@ -114,11 +114,3 @@ It is a assumed that we will have a simple, versioned, key/value store. Structur
   "email-target": "mailto:hello@marmalade-productions.co.uk"
 }
 ```
-
-[1]: https://cloud.githubusercontent.com/assets/58871/13395898/861c12d2-dee9-11e5-896a-e4d7b09b86a1.png
-[2]: https://cloud.githubusercontent.com/assets/58871/13396348/fd3d785e-deeb-11e5-8a2f-f82dac7bcaac.png
-[3]: https://cloud.githubusercontent.com/assets/58871/13396857/c83bd7b0-deee-11e5-8cf9-fc53e0df4a9d.png
-[4]: https://cloud.githubusercontent.com/assets/58871/13397166/a7acdbe6-def0-11e5-9f85-4c07fe3dd982.png
-[5]: https://cloud.githubusercontent.com/assets/58871/13398801/eb53ab70-def7-11e5-91d4-fd7067341ed4.png
-[6]: https://cloud.githubusercontent.com/assets/58871/13398980/da18b0e8-def8-11e5-8022-0cc5e1cc2add.png
-[7]: https://cloud.githubusercontent.com/assets/58871/13399111/95a60a40-def9-11e5-9f8d-d21b6366cf64.png
